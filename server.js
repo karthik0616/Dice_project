@@ -3,9 +3,10 @@ const path = require("path");
 
 const app = express();
 
+// Serve all static files from the project folder
 app.use(express.static(__dirname));
-app.use("/images", express.static(path.join(__dirname, "images")));
 
+// Home page
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "index.html"));
 });
