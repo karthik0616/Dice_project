@@ -1,23 +1,13 @@
 const express = require("express");
+const path = require("path");
 
 const app = express();
 
-app.get("/", function (request, response) {
-  response.sendFile(__dirname + "/index.html");
-  // response.send("<h1>Atulya Kaushik</h1>");
+app.use(express.static(__dirname));
+app.use("/images", express.static(path.join(__dirname, "images")));
+
+app.get("/", (req, res) => {
+  res.sendFile(path.join(__dirname, "index.html"));
 });
 
-app.listen(3000, function () {
-  console.log("Server Initiated !!");
-});
-
-app.get("/style.css", function (req, res) {
-  res.sendFile(__dirname + "/" + "style.css");
-});
-
-app.get("/script.js", function (req, res) {
-  res.sendFile(__dirname + "/" + "script.js");
-});
-
-app.use(express.static("public"));
-app.use("/images", express.static("images"));
+module.exports = app;

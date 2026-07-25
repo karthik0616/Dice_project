@@ -1,15 +1,14 @@
 {
   "name": "dice-project",
   "version": "1.0.0",
-  "description": "this is goin to be a dice project but hosted on local host via node and express.js",
-  "main": "script.js",
+  "description": "Dice project",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "author": "machha karthik",
+  "author": "Machha Karthik",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.21.2"
   }
 }
