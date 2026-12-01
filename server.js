@@ -3,7 +3,7 @@ const path = require("path");
 
 const app = express();
 
-// Serve all static files from the project folder
+// Serve all static files
 app.use(express.static(__dirname));
 
 // Home page
